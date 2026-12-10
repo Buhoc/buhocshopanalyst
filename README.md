@@ -73,6 +73,14 @@ preparados, siempre en solo lectura.
 - El módulo oficial **PrestaShop MCP Server**, instalado y en marcha.
 - Una cuenta de Claude que permita conectores personalizados.
 
+## Aviso de instalación
+
+Al instalar o actualizar, el módulo envía a buhoc.com el dominio de la tienda,
+su nombre y las versiones del módulo, de PrestaShop y de PHP. Así sabemos
+cuántas tiendas lo usan. No envía datos de productos, clientes ni pedidos.
+Espera como mucho 3 segundos y, si no hay conexión, la instalación sigue
+igual. El código está en `sendInstallNotice()`.
+
 ## Instalación
 
 1. Instala y activa **PrestaShop MCP Server** desde el catálogo de módulos.
@@ -104,6 +112,8 @@ Al desinstalarlo se borran sus ajustes y el servidor MCP deja de mostrar
 sus herramientas. No crea tablas ni cambia ningún dato de la tienda.
 
 ## English
+
+Install notice: on install and upgrade the module sends buhoc.com the shop domain and name and the module, PrestaShop and PHP versions, so we know how many shops use it. No product, customer or order data is sent.
 
 Free MCP tools for PrestaShop 8.2+ that let Claude (or any MCP client
 connected through the official **PrestaShop MCP Server** module) analyse
