@@ -1,5 +1,5 @@
 <div class="buhoc-admin">
-  <header class="bs-header"><img src="{$ba.logo|escape:'htmlall':'UTF-8'}" alt="Buhoc"><div><span class="bs-eyebrow">{l s='BUHOC · AI ANALYTICS' mod='buhocshopanalyst'}</span><h1>{l s='Shop Analyst for Claude' mod='buhocshopanalyst'}</h1></div><span class="bs-shop">{$ba.shop|escape:'htmlall':'UTF-8'}</span></header>
+  <header class="bs-header"><img src="{$ba.logo|escape:'htmlall':'UTF-8'}" alt="Buhoc"><div><span class="bs-eyebrow">{l s='BUHOC · AI ANALYTICS' mod='buhocshopanalyst'} · v{$ba.version|escape:'htmlall':'UTF-8'}</span><h1>{l s='Shop Analyst for Claude' mod='buhocshopanalyst'}</h1></div><span class="bs-shop">{$ba.shop|escape:'htmlall':'UTF-8'}</span></header>
 
   {foreach $ba.messages as $message}
     <div class="alert alert-{$message.type|escape:'htmlall':'UTF-8'}">{$message.text|escape:'htmlall':'UTF-8'}</div>

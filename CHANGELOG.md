@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.0.2
+
+- La cabecera de la configuración muestra la versión del módulo, como en el resto de módulos Buhoc.
+
 ## 1.0.1
 
 - Al instalar o actualizar, el módulo avisa a Buhoc del dominio de la tienda, su nombre y las versiones del módulo, PrestaShop y PHP, para saber cuántas tiendas lo usan. Espera 3 segundos como mucho y nunca hace fallar la instalación. No envía datos de productos, clientes ni pedidos.
