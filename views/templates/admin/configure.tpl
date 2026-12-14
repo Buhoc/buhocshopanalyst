@@ -168,5 +168,5 @@
     <button type="submit" name="submitBuhocanalystSettings" value="1" class="btn btn-primary">{l s='Save' mod='buhocshopanalyst'}</button>
   </form>
 
-  <footer class="bs-footer">{l s='Developed by' mod='buhocshopanalyst'} <strong>Buhoc</strong> · {l s='Shop Analyst for Claude' mod='buhocshopanalyst'} {$ba.version|escape:'htmlall':'UTF-8'} · <a href="https://www.buhoc.com/" target="_blank" rel="noopener">buhoc.com</a></footer>
+  {include file="./pie-buhoc.tpl" buhoc_pie=$ba.pie}
 </div>

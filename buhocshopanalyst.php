@@ -32,7 +32,7 @@ class Buhocshopanalyst extends Module
 {
     public const NOTICE_URL = 'https://www.buhoc.com/wp-json/buhoc/v1/aviso';
 
-    public const GUIDE_URL = 'https://www.buhoc.com/conectar-claude-prestashop/';
+    public const GUIDE_URL = 'https://www.buhoc.com/conectar-claude-prestashop-9/';
 
     /** Tools and prompts of src/Mcp/AnalystTools.php, for the configuration page. */
     public const TOOLS = [
@@ -45,7 +45,7 @@ class Buhocshopanalyst extends Module
     {
         $this->name = 'buhocshopanalyst';
         $this->tab = 'analytics_stats';
-        $this->version = '1.0.2';
+        $this->version = '1.0.3';
         $this->author = 'Buhoc';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -173,6 +173,7 @@ class Buhocshopanalyst extends Module
             'logo' => $this->_path . 'logo.png?v=' . $this->version,
             'shop' => Configuration::get('PS_SHOP_NAME'),
             'version' => $this->version,
+            'pie' => $this->buhocFooter(),
             'action' => $this->context->link->getAdminLink('AdminModules', true, [], ['configure' => $this->name]),
             'messages' => $messages,
             'status' => $this->mcpStatus(),
@@ -190,6 +191,26 @@ class Buhocshopanalyst extends Module
     /**
      * State of the official MCP server and of the registration of this module in it.
      */
+    /**
+     * Common Buhoc footer: link to buhoc.com and to the PDF guides in docs/.
+     */
+    private function buhocFooter(): array
+    {
+        $guides = [];
+        foreach (['es' => 'Guía (ES)', 'en' => 'Guide (EN)'] as $lang => $label) {
+            if (is_file(_PS_MODULE_DIR_ . $this->name . '/docs/readme_' . $lang . '.pdf')) {
+                $guides[] = ['label' => $label, 'url' => $this->_path . 'docs/readme_' . $lang . '.pdf'];
+            }
+        }
+
+        return [
+            'by' => $this->l('Developed by', 'configure'),
+            'name' => $this->l('Shop Analyst for Claude', 'configure'),
+            'version' => $this->version,
+            'guides' => $guides,
+        ];
+    }
+
     private function mcpStatus(): array
     {
         $compatible = version_compare(_PS_VERSION_, '8.2.0', '>=') && version_compare(PHP_VERSION, '8.1.0', '>=');

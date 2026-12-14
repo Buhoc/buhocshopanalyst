@@ -11,7 +11,9 @@ defecto tampoco ve nombres ni emails de clientes.
 
 Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buhoc.com).
 
-📖 **Guía para conectar Claude con tu tienda, paso a paso:** [www.buhoc.com/conectar-claude-prestashop/](https://www.buhoc.com/conectar-claude-prestashop/)
+📄 **Guía en PDF dentro del módulo** (español e inglés): `docs/readme_es.pdf` y `docs/readme_en.pdf`, enlazadas desde el pie de la configuración.
+
+📖 **Guía para conectar Claude con tu tienda, paso a paso:** [www.buhoc.com/conectar-claude-prestashop-9/](https://www.buhoc.com/conectar-claude-prestashop-9/)
 
 ## Qué hace
 
@@ -123,6 +125,8 @@ gross margins, products that do not sell, stock forecast with reorder
 quantities, abandoned carts and customer insights, plus three ready-made
 prompts. Everything is read-only, and customers are given by ID unless the
 merchant allows names and emails.
+
+PDF guide in English and Spanish inside the module (`docs/readme_en.pdf`), linked from the configuration footer.
 
 ## Licencia
 

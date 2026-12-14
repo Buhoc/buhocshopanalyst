@@ -34,7 +34,6 @@
 .buhoc-admin .bs-header h1 { color: #fff; font-size: 28px; margin: 5px 0 8px; font-weight: 700; }
 .buhoc-admin .bs-eyebrow { font-size: 11px; letter-spacing: 2px; color: #d6e8ff; font-weight: bold; }
 .buhoc-admin .bs-shop { margin-left: auto; background: rgba(255, 255, 255, .16); color: #fff; padding: 9px 16px; border-radius: 20px; font-weight: 600; }
-.buhoc-admin .bs-footer { text-align: center; color: var(--bs-muted); padding: 20px; }
 @media (max-width: 767px) {
   .buhoc-admin .bs-header { padding: 18px; gap: 12px; flex-wrap: wrap; }
   .buhoc-admin .bs-header h1 { font-size: 24px; }
@@ -85,3 +84,10 @@
 @media (max-width: 900px) {
   .buhoc-admin .ba-grid { grid-template-columns: 1fr; }
 }
+
+/* Pie común Buhoc (buhoc-comun/pie-buhoc.tpl). Igual en todos los módulos. */
+.buhoc-pie { text-align: center; color: #6b7a90; padding: 20px; font-size: 13px; line-height: 1.6; }
+.buhoc-pie a { color: #6b7a90; text-decoration: underline; text-underline-offset: 2px; }
+.buhoc-pie a:hover, .buhoc-pie a:focus { color: #173f7a; }
+.buhoc-pie__marca { font-weight: 700; }
+.buhoc-pie__guia { white-space: nowrap; }

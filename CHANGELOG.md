@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## 1.0.3
+
+- Guía de instalación y uso en PDF, en español e inglés, dentro del módulo (`docs/`) y enlazada desde el pie de la configuración.
+- Pie común de los módulos Buhoc, con enlace a buhoc.com en pestaña nueva.
+- El enlace a la guía paso a paso apunta a la dirección definitiva, www.buhoc.com/conectar-claude-prestashop-9/.
+
 ## 1.0.2
 
 - La cabecera de la configuración muestra la versión del módulo, como en el resto de módulos Buhoc.
