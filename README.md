@@ -15,6 +15,12 @@ Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buho
 
 📖 **Guía para conectar Claude con tu tienda, paso a paso:** [www.buhoc.com/conectar-claude-prestashop-9/](https://www.buhoc.com/conectar-claude-prestashop-9/)
 
+## Demostración en vídeo
+
+[![Analista de tienda para Claude en PrestaShop 9](https://www.buhoc.com/wp-content/uploads/2026/12/miniatura-analista.jpg)](https://www.buhoc.com/videos-prestashop/conectar-claude-prestashop-9/)
+
+[Ver cómo comprobar la conexión MCP y revisar ventas, margen y stock en 1 min 24 s](https://www.buhoc.com/videos-prestashop/conectar-claude-prestashop-9/)
+
 ## Qué hace
 
 ### Herramientas para Claude
